@@ -30,7 +30,14 @@
     "sameAs": ["https://www.instagram.com/adarshrenijohnn/", "https://www.facebook.com/adarshrenijohn/"]
   }
   </script>
-</head>
+<style>
+:root{--paper:#fff;--shelf:#f5f5f3;--ink:#202020;--green:#242424;--copper:#805b36;--rule:#ddd}
+.masthead{background:#fff;color:#222;border:0;border-bottom:1px solid #ddd;position:relative}.masthead-row{flex-direction:column;align-items:center;padding:1.5rem 0 1rem;gap:.6rem}.brand{font-family:Georgia,serif;font-size:clamp(1.7rem,4vw,3.3rem);font-weight:400;text-transform:uppercase;letter-spacing:.12em;white-space:normal;text-align:center}nav{justify-content:center}nav a{font-size:.85rem;text-transform:uppercase;letter-spacing:.07em}nav a:last-child{border:0;padding:0}
+.feature-banner{background:linear-gradient(115deg,#17191c,#3e3430);color:#fff;border:0}.feature-grid{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:clamp(2rem,7vw,7rem);padding-block:clamp(3rem,6vw,6rem);min-height:0;max-width:68rem}.feature-cover{display:block;width:min(100%,285px);justify-self:center;transform:none}.feature-cover img{display:block;width:100%;height:auto;box-shadow:15px 20px 40px #0008}.feature-banner h1{font-size:clamp(3rem,6vw,5.5rem);margin:.8rem 0;line-height:1.05}.feature-banner .overline{color:#e8d2ad}.feature-tagline{font-family:Georgia,serif;font-size:1.5rem;color:#eee;margin-bottom:1rem}.feature-banner .hero-actions{margin-top:1.6rem}.feature-buy{background:#fff;color:#222;border:1px solid #fff;text-transform:uppercase;letter-spacing:.08em}.feature-buy:hover{background:#e5d3b8}
+.books-heading{justify-content:center;text-align:center;flex-direction:column;border:0}.shelf{grid-template-columns:repeat(5,minmax(0,1fr));gap:1.3rem}.book{background:transparent;border:0;padding:.5rem;box-shadow:none;text-align:center}.book:hover{box-shadow:none}.book img{height:clamp(150px,19vw,250px);width:auto;max-width:100%;object-fit:contain}.book h3{font-size:1.35rem}.book p:not(.category):not(.edition){font-size:.88rem}.book .text-link{font-size:.85rem}.book .category{margin-top:.4rem}.discover{text-align:center;padding-block:4rem}.discover h2{margin:.6rem 0 2rem}.genre-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-bottom:2rem}.genre-grid a{display:flex;align-items:center;justify-content:center;gap:1rem;background:#f3f1ed;padding:1.5rem;text-decoration:none;font-family:Georgia,serif;font-size:1.4rem}.genre-grid img{width:28%;height:auto;box-shadow:3px 5px 12px #0003}.about-portrait{width:100%;max-width:220px;display:block;margin-bottom:1.5rem}.newsroom{background:#252525}
+@media(max-width:65rem){.shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:45rem){.feature-grid{grid-template-columns:1fr;text-align:center;gap:1.8rem}.feature-cover{width:min(55%,210px)}.feature-banner .hero-actions{justify-content:center}.feature-banner h1{font-size:3.5rem}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.book{display:flex;flex-direction:column;gap:.7rem;padding:.3rem}.book img{width:auto;height:180px;max-width:100%;align-self:center}.book h3{font-size:1.25rem}.genre-grid{grid-template-columns:1fr}.genre-grid img{width:65px}.masthead-row{align-items:center}.brand{font-size:1.6rem}nav a{font-size:.7rem}}
+</style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead" id="home">
@@ -47,25 +54,12 @@
     </div>
   </header>
   <main id="main">
-    <section class="frame hero" aria-labelledby="author">
-      <div class="hero-title">
-        <p class="overline">Author · Entrepreneur · Editor-in-Chief</p>
-        <h1 id="author">Adarsh<br>Reni John</h1>
-      </div>
-      <div class="hero-intro">
-        <p class="introduction">I write crime fiction and practical non-fiction in Surrey, England. I’m also the owner and Editor-in-Chief of <cite>UK Live Brief</cite>.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#books">Explore my books</a>
-          <a class="button button-paper" href="#editorial">Read my journalism</a>
-        </div>
-      </div>
-      <img class="portrait" src="./assets/adarsh-reni-john.webp" alt="Adarsh Reni John" width="1000" height="1000" fetchpriority="high">
-    </section>
+    <section class="feature-banner" aria-labelledby="feature-title"><div class="frame feature-grid"><a class="feature-cover" href="https://www.amazon.co.uk/dp/B0HSP3MY9X"><img src="./assets/the-final-cue.webp" alt="The Final Cue book cover" width="516" height="780" fetchpriority="high"></a><div><p class="overline">From Adarsh Reni John</p><h1 id="feature-title">The Final Cue</h1><p class="feature-tagline">A psychological crime thriller</p><p>A confession interrupts a sold-out performance. After eleven seconds of darkness, stage manager June Callahan must uncover what happened backstage.</p><div class="hero-actions"><a class="button feature-buy" href="https://www.amazon.co.uk/dp/B0HSP3MY9X">Discover the novel</a></div></div></div></section>
 
     <section class="books-section" id="books" aria-labelledby="books-heading">
       <div class="frame section-pad">
         <div class="books-heading">
-          <h2 id="books-heading">Published books</h2>
+          <h2 id="books-heading">Recent releases</h2>
           <div class="filters" role="group" aria-label="Filter books by genre" hidden>
             <button type="button" data-genre="all" aria-pressed="true">All books</button>
             <button type="button" data-genre="crime" aria-pressed="false">Crime fiction</button>
@@ -128,7 +122,7 @@
       </div>
     </section>
 
-    <section class="newsroom" id="editorial" aria-labelledby="editorial-heading">
+    <section class="discover frame" aria-labelledby="discover-title"><p class="overline">Find your next read</p><h2 id="discover-title">Discover the stories</h2><div class="genre-grid"><a href="#final-cue-title"><img src="./assets/the-returned.webp" alt="" loading="lazy"><span>Crime &amp; thrillers</span></a><a href="#early-signs-title"><img src="./assets/spot-the-early-signs.webp" alt="" loading="lazy"><span>Parenting &amp; non-fiction</span></a><a href="#india-title"><img src="./assets/india-beyond-the-postcard.webp" alt="" loading="lazy"><span>Travel &amp; discovery</span></a></div><a class="button button-dark" href="#books">View all books</a></section><section class="newsroom" id="editorial" aria-labelledby="editorial-heading">
       <div class="frame news-layout">
         <div class="news-intro">
           <p class="overline">Journalism</p>
@@ -158,7 +152,7 @@
     </section>
 
     <div class="frame background-sections">
-      <section id="about" aria-labelledby="about-heading">
+      <section id="about" aria-labelledby="about-heading"><img class="about-portrait" src="./assets/adarsh-reni-john.webp" alt="Adarsh Reni John" loading="lazy">
         <h2 id="about-heading">About the author</h2>
         <p>Adarsh Reni John is an independent author based in Surrey. In his crime fiction, a missing stage cue or an entry in an official record can change the course of an investigation.</p>
         <p>His other books grew out of different interests, from travelling in India to how young children learn and communicate. Alongside his books, he leads the newsroom at <cite>UK Live Brief</cite>.</p>
