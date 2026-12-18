@@ -62,6 +62,14 @@
 .writing-maritime .writing-status{border-color:#68646b}
 @media(max-width:55rem){.writing-grid{grid-template-columns:1fr 1fr}.writing-maritime{grid-column:1/-1}.writing-heading{align-items:start;flex-direction:column;gap:.75rem}}
 @media(max-width:43rem){.writing-grid{grid-template-columns:1fr}.writing-project{min-height:190px}.writing-maritime{grid-column:auto}}
+.writing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.writing-maritime{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(1.5rem,5vw,4rem);padding:clamp(1.3rem,4vw,3rem);background:radial-gradient(ellipse at 20% 40%,#25353d,#161d25 66%);border:0}
+.writing-poster{display:block;max-width:330px;width:100%;height:auto;justify-self:center;box-shadow:8px 12px 30px #0006}
+.writing-feature-copy{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.writing-feature-copy h3{color:#f7e9c9;font-size:clamp(2.5rem,5.2vw,4.6rem)}
+.writing-feature-copy .novel-subtitle{font:italic 1.4rem Georgia,serif;color:#ddcbb0}
+.writing-maritime .writing-status{margin-top:1rem;width:fit-content}
+@media(max-width:43rem){.writing-grid{grid-template-columns:1fr}.writing-maritime{grid-template-columns:1fr;grid-column:auto;gap:1.6rem;text-align:left}.writing-poster{width:min(100%,300px)}.writing-feature-copy h3{font-size:clamp(2.4rem,10vw,3.2rem)}}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -157,10 +165,14 @@
     </div>
     <div class="writing-grid">
       <article class="writing-project writing-maritime">
-        <p class="project-type">Maritime fantasy &amp; mystery</p>
-        <h3>Carabushon</h3>
-        <p>A lost ship, mysterious waters and a secret hidden beneath the sea.</p>
-        <span class="writing-status">In development</span>
+        <img class="writing-poster" src="./assets/carabuson-poster.webp" width="800" height="1200" alt="The Carabusion: Rise of a Legend — promotional artwork featuring a boy with a compass, a storm and a lost ship" loading="lazy">
+        <div class="writing-feature-copy">
+          <p class="project-type">Maritime fantasy &amp; mystery</p>
+          <h3>Carabushon</h3>
+          <p class="novel-subtitle">Rise of a Legend</p>
+          <p>A lost ship, mysterious waters and a secret hidden beneath the sea.</p>
+          <span class="writing-status">In development</span>
+        </div>
       </article>
       <article class="writing-project">
         <p class="project-type">Novel in development</p>
