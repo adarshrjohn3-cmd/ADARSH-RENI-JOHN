@@ -64,6 +64,8 @@
 @media(max-width:43rem){.writing-grid{grid-template-columns:1fr}.writing-project{min-height:190px}.writing-maritime{grid-column:auto}}
 .writing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .writing-maritime{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(1.5rem,5vw,4rem);padding:clamp(1.3rem,4vw,3rem);background:radial-gradient(ellipse at 20% 40%,#25353d,#161d25 66%);border:0}
+.writing-veskara{background:radial-gradient(ellipse at 20% 40%,#34453a,#17261e 70%)}
+.writing-grid > .writing-project:last-child{grid-column:1/-1}
 .writing-poster{display:block;max-width:330px;width:100%;height:auto;justify-self:center;box-shadow:8px 12px 30px #0006}
 .writing-feature-copy{display:flex;flex-direction:column;gap:1rem;min-width:0}
 .writing-feature-copy h3{color:#f7e9c9;font-size:clamp(2.5rem,5.2vw,4.6rem)}
@@ -174,11 +176,14 @@
           <span class="writing-status">In development</span>
         </div>
       </article>
-      <article class="writing-project">
-        <p class="project-type">Novel in development</p>
-        <h3>VESKARA</h3>
-        <p>A new fictional world currently taking shape.</p>
-        <span class="writing-status">Working title</span>
+      <article class="writing-project writing-maritime writing-veskara">
+        <img class="writing-poster" src="./assets/veskara-approved.webp" width="800" height="1200" alt="VESKARA — explorers overlooking a hidden valley, ancient stone giants and a distant settlement" loading="lazy">
+        <div class="writing-feature-copy">
+          <p class="project-type">Fantasy adventure &amp; mystery</p>
+          <h3>VESKARA</h3>
+          <p>Modern explorers discover an unfamiliar world of colossal creatures and a civilisation shaped by centuries of isolation.</p>
+          <span class="writing-status">In development</span>
+        </div>
       </article>
       <article class="writing-project">
         <p class="project-type">Forensic thriller</p>
