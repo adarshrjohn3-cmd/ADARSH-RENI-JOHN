@@ -44,6 +44,24 @@
 @media(max-width:43rem){.brand{font-size:1.35rem}.brand small{font-size:.57rem;letter-spacing:.08em}.author-grid{grid-template-columns:1fr;gap:1.8rem;padding-block:2.1rem 2.6rem}.author-grid h1{font-size:clamp(3rem,13vw,4.5rem);margin:.6rem 0 .85rem}.author-picture{max-width:100%;width:min(100%,320px);justify-self:start;box-shadow:6px 6px 0 #d9cec5}.author-grid p:not(.overline){font-size:1rem}.author-links{gap:.5rem}.author-links a{font-size:.8rem;padding:.6rem .8rem}.feature-heading{font-size:2.1rem;text-align:center}.feature-grid{grid-template-columns:1fr;gap:2rem}.feature-cover{width:min(68%,230px)}.feature-banner h3{font-size:2.65rem}.shelf{grid-template-columns:1fr;gap:1rem}.book{display:grid;grid-template-columns:minmax(90px,30%) minmax(0,1fr);gap:1rem;padding:1rem;align-items:start}.book img{width:100%;height:auto;align-self:start}.book h3{font-size:1.3rem}.book p:not(.category):not(.edition){font-size:.88rem}.book .category{font-size:.66rem}.genre-grid{gap:.75rem}.genre-grid img{height:115px}.news-layout,.background-sections,.contact-content{grid-template-columns:1fr}.reports{border-left:0;border-top:1px solid #6d6870;padding:1.5rem 0 0}.desk-stories{grid-template-columns:1fr}.background-sections{gap:2rem}.contact-content{padding-block:2.2rem}}
 @media(max-width:340px){.brand{font-size:1.15rem}.menu-toggle{padding:.45rem .55rem}.book{grid-template-columns:1fr}.book img{width:auto;height:190px;justify-self:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.writing-section{background:#fff;border-bottom:1px solid var(--rule)}
+.writing-inner{padding-block:clamp(2.6rem,5.5vw,5.25rem)}
+.writing-heading{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:1.8rem}
+.writing-heading h2{margin-top:.45rem}
+.writing-heading>p{max-width:36ch;color:var(--muted);font-size:.95rem}
+.writing-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1rem}
+.writing-project{border:1px solid var(--rule);border-top:4px solid var(--accent);background:#f4f1ed;display:flex;flex-direction:column;gap:1rem;padding:clamp(1.2rem,2.7vw,2.25rem);min-width:0}
+.writing-project h3{font-size:clamp(1.65rem,3vw,2.6rem);overflow-wrap:anywhere}
+.writing-project p:not(.project-type){color:var(--muted);font-size:.95rem;max-width:36ch}
+.writing-project .project-type,.writing-status{font:600 .72rem/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em}
+.project-type{color:var(--accent)}
+.writing-status{margin-top:auto;border-top:1px solid var(--rule);padding-top:1rem;color:var(--accent)}
+.writing-maritime{background:#292b31;border-color:#292b31;color:#fff}
+.writing-maritime .project-type,.writing-maritime .writing-status{color:#e9bac6}
+.writing-maritime p:not(.project-type){color:#ece8e9}
+.writing-maritime .writing-status{border-color:#68646b}
+@media(max-width:55rem){.writing-grid{grid-template-columns:1fr 1fr}.writing-maritime{grid-column:1/-1}.writing-heading{align-items:start;flex-direction:column;gap:.75rem}}
+@media(max-width:43rem){.writing-grid{grid-template-columns:1fr}.writing-project{min-height:190px}.writing-maritime{grid-column:auto}}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -52,6 +70,7 @@
       <a class="brand" href="#home">Adarsh Reni John<small>Author &amp; Editor-in-Chief</small></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">Menu</span></button>
       <nav id="main-nav" aria-label="Main navigation">
         <a href="#books">Books</a>
+        <a href="#writing">In the works</a>
         <a href="#editorial">UK Live Brief</a>
         <a href="#film">Film &amp; writing</a>
         <a href="#about">About</a>
@@ -130,7 +149,35 @@
       </div>
     </section>
 
-    <section class="discover frame" aria-labelledby="discover-title"><h2 id="discover-title">Explore by genre</h2><div class="genre-grid"><a href="#books" data-select-genre="crime"><img src="./assets/the-returned.webp" alt="" loading="lazy"><span>Crime &amp; thrillers</span></a><a href="#books" data-select-genre="parenting"><img src="./assets/spot-the-early-signs.webp" alt="" loading="lazy"><span>Parenting</span></a><a href="#books" data-select-genre="travel"><img src="./assets/india-beyond-the-postcard.webp" alt="" loading="lazy"><span>Travel</span></a><a href="#books" data-select-genre="children"><img src="./assets/little-fantasy-adventures.webp" alt="" loading="lazy"><span>Children’s books</span></a></div><a class="button button-dark" href="#books" data-select-genre="all">View all books</a></section><section class="newsroom" id="editorial" aria-labelledby="editorial-heading">
+    <section class="writing-section" id="writing" aria-labelledby="writing-heading">
+  <div class="frame writing-inner">
+    <div class="writing-heading">
+      <div><p class="overline">From the writing desk</p><h2 id="writing-heading">Novels in progress</h2></div>
+      <p>Stories I’m currently developing. Publication details will be announced when available.</p>
+    </div>
+    <div class="writing-grid">
+      <article class="writing-project writing-maritime">
+        <p class="project-type">Maritime fantasy &amp; mystery</p>
+        <h3>Carabushon</h3>
+        <p>A lost ship, mysterious waters and a secret hidden beneath the sea.</p>
+        <span class="writing-status">In development</span>
+      </article>
+      <article class="writing-project">
+        <p class="project-type">Novel in development</p>
+        <h3>VESKARA</h3>
+        <p>A new fictional world currently taking shape.</p>
+        <span class="writing-status">Working title</span>
+      </article>
+      <article class="writing-project">
+        <p class="project-type">Forensic thriller</p>
+        <h3>Title to be announced</h3>
+        <p>A private investigator revisits a case that has remained unresolved for nineteen years.</p>
+        <span class="writing-status">In development</span>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="discover frame" aria-labelledby="discover-title"><h2 id="discover-title">Explore by genre</h2><div class="genre-grid"><a href="#books" data-select-genre="crime"><img src="./assets/the-returned.webp" alt="" loading="lazy"><span>Crime &amp; thrillers</span></a><a href="#books" data-select-genre="parenting"><img src="./assets/spot-the-early-signs.webp" alt="" loading="lazy"><span>Parenting</span></a><a href="#books" data-select-genre="travel"><img src="./assets/india-beyond-the-postcard.webp" alt="" loading="lazy"><span>Travel</span></a><a href="#books" data-select-genre="children"><img src="./assets/little-fantasy-adventures.webp" alt="" loading="lazy"><span>Children’s books</span></a></div><a class="button button-dark" href="#books" data-select-genre="all">View all books</a></section><section class="newsroom" id="editorial" aria-labelledby="editorial-heading">
       <div class="frame news-layout">
         <div class="news-intro">
           <p class="overline">Journalism</p>
