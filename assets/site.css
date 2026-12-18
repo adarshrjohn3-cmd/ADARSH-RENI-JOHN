@@ -201,3 +201,44 @@ footer { background: #202923; color: #fffaf1; }
   .desk-stories { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Editorial redesign: warm ivory, ink and restrained brass */
+:root{--paper:#fffdf8;--shelf:#f5f2ec;--ink:#17212b;--green:#182b3d;--muted:#505b64;--copper:#89602e;--rule:#ded8cd;--gutter:clamp(1.25rem,5vw,5rem)}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:1rem;line-height:1.7}
+h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.frame{width:min(100% - 2 * var(--gutter),82rem)}
+.masthead{position:sticky;top:0;z-index:5;background:#fffdf8f5;backdrop-filter:blur(12px);border-top:3px solid #a77d43}
+.masthead-row{padding-block:1.1rem}
+.brand{font-size:1.65rem;white-space:nowrap}
+nav a{font-size:.84rem;font-weight:600;letter-spacing:.015em}
+nav a:last-child{border:1px solid var(--ink);padding-inline:1rem}
+section[id],footer[id]{scroll-margin-top:7rem}
+.hero{min-height: min(680px,75vh);padding-block:clamp(3rem,7vw,7rem);grid-template-columns:1.1fr .9fr;gap:0 clamp(2rem,6vw,6rem)}
+h1{font-size:clamp(4rem,8vw,8rem);letter-spacing:-.065em}
+.hero-title:before{content:"";display:block;width:3.5rem;height:2px;background:#a77d43;margin-bottom:1.5rem}
+.introduction{font-size:clamp(1.05rem,1.5vw,1.3rem);max-width:43ch}
+.portrait{width:100%;max-width:34rem;aspect-ratio:4/5;object-fit:cover;object-position:center;box-shadow:18px 18px 0 #e7ddcc;border:1px solid #d9cdbb}
+.button{min-height:3.2rem;font-size:.88rem;letter-spacing:.025em;border-radius:3px;padding-inline:1.35rem;transition:background .2s,color .2s}
+.button-dark:hover{background:#344b60}
+.books-heading{border-bottom:1px solid var(--rule);padding-bottom:1.7rem}
+.section-pad,.background-sections{padding-block:clamp(3.5rem,7vw,7rem)}
+.shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:2rem}
+.book{display:flex;flex-direction:column;align-items:stretch;padding:1.6rem;background:var(--paper);border:1px solid var(--rule);border-radius:4px;gap:1.4rem;transition:transform .2s,box-shadow .2s}
+.book:hover{transform:translateY(-4px);box-shadow:0 12px 30px #17212b12}
+.book img{height:245px;width:auto;max-width:100%;object-fit:contain;align-self:center;box-shadow:4px 7px 15px #17212b25}
+.book>div{display:flex;flex-direction:column;flex:1;max-width:none}
+.book h3{font-size:1.8rem}
+.book .text-link{margin-top:auto;padding-top:1rem}
+.category,.overline{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.11em;text-transform:uppercase}
+.filters button{font-size:.8rem;border-radius:3px}
+.newsroom{background:#182b3d}
+.news-layout{padding-block:clamp(3.5rem,7vw,7rem)}
+.news-intro h2{font-size:clamp(3rem,5vw,5rem)}
+.reports{border-color:#657789}
+.desk-stories{border-color:#657789}
+.background-sections{grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
+.background-sections section{border-top:2px solid #a77d43;padding-top:1.6rem}
+footer{background:#101c28}
+@media(max-width:65rem){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.masthead-row{flex-wrap:wrap}.background-sections{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:45rem){.masthead{position:relative}.masthead-row{padding-block:.8rem}.brand{font-size:1.45rem}nav{gap:.2rem 1rem}nav a{font-size:.8rem;min-height:2rem}nav a:last-child{padding-inline:.6rem}.hero{min-height:0;grid-template-areas:"title" "portrait" "intro";grid-template-columns:1fr;gap:1.5rem;padding-block:2.5rem 3.5rem}.hero-title:before{margin-bottom:1rem}h1{font-size:clamp(3.5rem,13vw,5.5rem)}.portrait{justify-self:start;width:min(94%,25rem);aspect-ratio:5/4;box-shadow:10px 10px 0 #e7ddcc}.shelf,.background-sections{grid-template-columns:1fr}.book{display:grid;grid-template-columns:minmax(90px,30%) minmax(0,1fr);padding:1rem;gap:1rem}.book img{width:100%;height:auto;align-self:start}.book h3{font-size:1.4rem}.book p:not(.category):not(.edition){font-size:.9rem}.background-sections section+section{border-top:2px solid #a77d43}.news-layout{grid-template-columns:1fr}.contact-content{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.book:hover{transform:none}}
